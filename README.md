@@ -9,10 +9,10 @@ Resize, crop and rotate your uploaded image using a clear user interface.
 
 # Install
 
-Just use yarn or npm to add it to your project:
+Just use PNPM to add it to your project:
 
 ```
-yarn add react-avatar-editor
+pnpm add react-avatar-editor
 ```
 
 respective
@@ -20,6 +20,21 @@ respective
 ```
 npm install --save react-avatar-editor
 ```
+
+## Prebuilt dist (no build on install)
+
+This fork ships a prebuilt UMD bundle in [dist/index.js](dist/index.js) and exports it via [package.json](package.json). There are no install-time or publish-time build scripts.
+
+- Install via PNPM and it resolves to the prebuilt dist immediately.
+- If you consume this repo directly via a git URL or local path, ensure the `dist` folder is committed. If you make changes to `src/`, run `pnpm i && pnpm build` to refresh [dist/index.js](dist/index.js).
+
+Example with PNPM:
+
+```
+pnpm add <git-url-or-local-path-to-this-repo>
+```
+
+No additional build step is required.
 
 # Demo
 
