@@ -85,8 +85,8 @@ importers:
         specifier: ^2.6.1
         version: 2.7.1
       rollup:
-        specifier: ^0.45.2
-        version: 0.45.2
+        specifier: ^2.79.2
+        version: 2.79.2
       rollup-plugin-babel:
         specifier: ^2.7.1
         version: 2.7.1
@@ -3177,8 +3177,9 @@ packages:
     resolution: {integrity: sha512-6yjnIwfjpSrqA8IafyIu7fsEyeImNR4aDjA1bQ7KWeVuiA+Clfsx8+PGQkyABWIQzmauQ//tIJ5wAxLXsXs8qQ==}
     deprecated: rollup-watch functionality is now included in Rollup itself
 
-  rollup@0.45.2:
-    resolution: {integrity: sha512-2+bq5GQSrocdhr+M92mOQRmF1evtLRzv9NdmEC2wo7BILvTG8irHCtD0q+zg8ikNu63iJicdN5IzyxAXRTFKOQ==}
+  rollup@2.79.2:
+    resolution: {integrity: sha512-fS6iqSPZDs3dr/y7Od6y5nha8dW1YnbgtsyotCVvoFGKbERG++CVRFv1meyGDE1SNItQA8BrnCw7ScdAhRJ3XQ==}
+    engines: {node: '>=10.0.0'}
     hasBin: true
 
   rsvp@3.6.2:
@@ -7988,9 +7989,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  rollup@0.45.2:
-    dependencies:
-      source-map-support: 0.4.18
+  rollup@2.79.2:
+    optionalDependencies:
+      fsevents: 2.3.3
 
   rsvp@3.6.2: {}
 
