@@ -85,8 +85,8 @@ importers:
         specifier: ^2.6.1
         version: 2.7.1
       rollup:
-        specifier: ^0.45.2
-        version: 0.45.2
+        specifier: ^2.80.0
+        version: 2.80.0
       rollup-plugin-babel:
         specifier: ^2.7.1
         version: 2.7.1
@@ -1730,7 +1730,7 @@ packages:
 
   glob@7.2.3:
     resolution: {integrity: sha512-nFR0zLpU2YCaRxwoCJvL6UvCH2JFyFVIvwTLsIf21AuHlMskA1hhTdk+LlYJtOlYt9v6dvszD2BGRqBL+iQK9Q==}
-    deprecated: Glob versions prior to v9 are no longer supported
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   globals@11.12.0:
     resolution: {integrity: sha512-WOBp/EEGUiIsJSp7wcv/y6MO+lV9UoncWqxuFfm8eBwzWNgyfBd6Gz+IeKQ9jCmyhoH99g15M3T+QaVHFjizVA==}
@@ -2446,6 +2446,9 @@ packages:
 
   lodash@4.17.21:
     resolution: {integrity: sha512-v2kDEe57lecTulaDIuNTPy3Ry4gLGJ6Z1O3vE1krgXZNrsQ+LFTGHVxVjcXPs17LhbZVGedAJv8XZ1tvj5FvSg==}
+
+  lodash@4.17.23:
+    resolution: {integrity: sha512-LgVTMpQtIopCi79SJeDiP0TfWi5CNEc/L/aRdTh3yIvmZXTnheWpKjSZhnvMl8iXbC1tFg9gdHHDMLoV7CnG+w==}
 
   longest@1.0.1:
     resolution: {integrity: sha512-k+yt5n3l48JU4k8ftnKG6V7u32wyH2NfKzeMto9F/QRE0amxy/LayxwlvjjkZEIzqR+19IrtFO8p5kB9QaYUFg==}
@@ -3177,8 +3180,9 @@ packages:
     resolution: {integrity: sha512-6yjnIwfjpSrqA8IafyIu7fsEyeImNR4aDjA1bQ7KWeVuiA+Clfsx8+PGQkyABWIQzmauQ//tIJ5wAxLXsXs8qQ==}
     deprecated: rollup-watch functionality is now included in Rollup itself
 
-  rollup@0.45.2:
-    resolution: {integrity: sha512-2+bq5GQSrocdhr+M92mOQRmF1evtLRzv9NdmEC2wo7BILvTG8irHCtD0q+zg8ikNu63iJicdN5IzyxAXRTFKOQ==}
+  rollup@2.80.0:
+    resolution: {integrity: sha512-cIFJOD1DESzpjOBl763Kp1AH7UE/0fcdHe6rZXUdQ9c50uvgigvW97u3IcSeBwOkgqL/PXPBktBCh0KEu5L8XQ==}
+    engines: {node: '>=10.0.0'}
     hasBin: true
 
   rsvp@3.6.2:
@@ -5731,7 +5735,7 @@ snapshots:
   eslint-plugin-flowtype@2.50.3(eslint@4.18.2):
     dependencies:
       eslint: 4.18.2
-      lodash: 4.17.21
+      lodash: 4.17.23
 
   eslint-plugin-import@2.32.0(eslint@4.18.2):
     dependencies:
@@ -7155,6 +7159,8 @@ snapshots:
 
   lodash@4.17.21: {}
 
+  lodash@4.17.23: {}
+
   longest@1.0.1: {}
 
   loose-envify@1.4.0:
@@ -7988,9 +7994,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  rollup@0.45.2:
-    dependencies:
-      source-map-support: 0.4.18
+  rollup@2.80.0:
+    optionalDependencies:
+      fsevents: 2.3.3
 
   rsvp@3.6.2: {}
 
